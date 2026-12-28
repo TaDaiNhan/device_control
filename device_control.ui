@@ -69,16 +69,16 @@ QPushButton#btn_off_1:checked, QPushButton#btn_off_2:checked, QPushButton#btn_of
    <widget class="QLabel" name="lbl_header">
     <property name="geometry">
      <rect>
-      <x>100</x>
-      <y>22</y>
-      <width>1040</width>
-      <height>40</height>
+      <x>260</x>
+      <y>4</y>
+      <width>660</width>
+      <height>82</height>
      </rect>
     </property>
     <property name="font">
      <font>
       <family>Arial</family>
-      <pointsize>14</pointsize>
+      <pointsize>11</pointsize>
       <weight>75</weight>
       <bold>true</bold>
      </font>
@@ -87,7 +87,40 @@ QPushButton#btn_off_1:checked, QPushButton#btn_off_2:checked, QPushButton#btn_of
      <string notr="true">color: #003366;</string>
     </property>
     <property name="text">
-     <string>HỆ THỐNG ĐIỀU KHIỂN &amp; GIÁM SÁT THIẾT BỊ</string>
+     <string>TRƯỜNG ĐẠI HỌC SƯ PHẠM KỸ THUẬT TP.HCM
+KHOA ĐIỆN - ĐIỆN TỬ
+CƠ SỞ VÀ ỨNG DỤNG IOT</string>
+    </property>
+    <property name="alignment">
+     <set>Qt::AlignCenter</set>
+    </property>
+   </widget>
+   <widget class="QLabel" name="lbl_student">
+    <property name="geometry">
+     <rect>
+      <x>930</x>
+      <y>32</y>
+      <width>230</width>
+      <height>48</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>Arial</family>
+      <pointsize>11</pointsize>
+      <weight>75</weight>
+      <bold>true</bold>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">color: #003366;</string>
+    </property>
+    <property name="text">
+     <string>TẠ ĐẠI NHÂN
+MSSV: 24119163</string>
+    </property>
+    <property name="alignment">
+     <set>Qt::AlignRight|Qt::AlignVCenter</set>
     </property>
    </widget>
    <widget class="QFrame" name="line_header">
@@ -973,7 +1006,7 @@ Dự báo (+1h): --</string>
      <string notr="true">color: #444444;</string>
     </property>
     <property name="text">
-     <string>Sinh viên thực hiện: Tạ Đại Nhân - MSSV: 24119163   |   Nguồn dữ liệu: Open-Meteo (TP.HCM)</string>
+     <string>Nguồn dữ liệu: Open-Meteo (TP.HCM)</string>
     </property>
     <property name="alignment">
      <set>Qt::AlignRight|Qt::AlignVCenter</set>
