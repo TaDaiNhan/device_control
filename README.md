@@ -1,7 +1,7 @@
 # Hệ thống Điều khiển & Giám sát Thiết bị IoT (PyQt5)
 
 - **Sinh viên thực hiện:** Tạ Đại Nhân - MSSV: 24119163
-- **Môn học:** Cơ sở và Ứng dụng IoT (`ITFA436064`) — Trường Đại học Sư phạm Kỹ thuật TP.HCM (HCM-UTE)
+- **Môn học:** Cơ sở và Ứng dụng IoT (`ITFA336064`) — Trường Đại học Công nghệ Kỹ thuật TP.HCM (HCM-UTE)
 
 ## Chức năng chính
 

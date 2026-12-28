@@ -87,7 +87,7 @@ QPushButton#btn_off_1:checked, QPushButton#btn_off_2:checked, QPushButton#btn_of
      <string notr="true">color: #003366;</string>
     </property>
     <property name="text">
-     <string>TRƯỜNG ĐẠI HỌC SƯ PHẠM KỸ THUẬT TP.HCM
+     <string>TRƯỜNG ĐẠI HỌC CÔNG NGHỆ KỸ THUẬT TP.HCM
 KHOA ĐIỆN - ĐIỆN TỬ
 CƠ SỞ VÀ ỨNG DỤNG IOT</string>
     </property>

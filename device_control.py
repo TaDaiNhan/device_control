@@ -412,7 +412,7 @@ class Ui_MainWindow(object):
     def retranslateUi(self, MainWindow):
         _translate = QtCore.QCoreApplication.translate
         MainWindow.setWindowTitle(_translate("MainWindow", "Điều khiển 4 thiết bị IoT"))
-        self.lbl_header.setText(_translate("MainWindow", "TRƯỜNG ĐẠI HỌC SƯ PHẠM KỸ THUẬT TP.HCM\n"
+        self.lbl_header.setText(_translate("MainWindow", "TRƯỜNG ĐẠI HỌC CÔNG NGHỆ KỸ THUẬT TP.HCM\n"
 "KHOA ĐIỆN - ĐIỆN TỬ\n"
 "CƠ SỞ VÀ ỨNG DỤNG IOT"))
         self.lbl_student.setText(_translate("MainWindow", "TẠ ĐẠI NHÂN\n"
